@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "lua-5.4.7.tar.gz",
+      "gost12": "fcc2fc2470136a6829273b9c3e4b06f4016e0c56e3d05d1317829ab8a21738ad",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lua-5.4.7.tar.gz",
+      "remote_url": "https://www.lua.org/ftp/lua-5.4.7.tar.gz",
+      "sha256": "9fbf5e28ef86c69858f6d3d34eccc32e911c1a28b4120ff3e84aaa70cfbf1e30",
+      "size": 374097,
+      "token": "https://www.lua.org/ftp/lua-5.4.7.tar.gz",
+      "wanted": "lua-5.4.7.tar.gz"
+    },
+    {
+      "dst_name": "lua-5.4.7-shared_library-1.patch",
+      "gost12": "f1a61e8cad53d85453c1fa4a51f0ade09524cbc17aa1ccaff1b3dc1cc7fce45d",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "lua-5.4.7-shared_library-1.patch",
+      "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.2/lua-5.4.7-shared_library-1.patch",
+      "sha256": "44324a802822f0a35d095aaad2f5f58fa7b1821ae87ae44dbcfc8a23fcd2e67e",
+      "size": 3403,
+      "token": "https://www.linuxfromscratch.org/patches/blfs/12.2/lua-5.4.7-shared_library-1.patch",
+      "wanted": "lua-5.4.7-shared_library-1.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lua",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.4.7-1",
+    "name": "lua",
+    "release": "1",
+    "version": "5.4.7"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lua.spec",
+    "gost12": "40939cf6f76bbcc92fccd1ff4f43c0e5ff5c4d100db56ac8166de0b0781e27bd",
+    "preprocessed_sha256": "eec3f3766113dc717b7e6ab3c2533183883ebdf30b7209790b10ce772c62a4e5",
+    "sha256": "ca0e51bacc3065c25e047d1004c39aa31437ed51894e58ab846373a084111028"
+  }
+}

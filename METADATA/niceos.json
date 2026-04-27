@@ -1,0 +1,115 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:lua:lua:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "readline-devel"
+    ],
+    "Conflicts": [
+      "lua < 5.4.4-5"
+    ],
+    "Requires": [
+      "lua = 5.4.7-1",
+      "lua-libs = 5.4.7-1",
+      "readline"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lua@5.4.7-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b82b22c1c5e14ef5bc9c7a79b9c3939b3e9cb00c51d4822e1b2930e1c6d50bc0",
+  "metadata_format": 2,
+  "package_dir": "lua",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lua.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lua-5.4.7.tar.gz",
+        "gost12": "fcc2fc2470136a6829273b9c3e4b06f4016e0c56e3d05d1317829ab8a21738ad",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lua-5.4.7.tar.gz",
+        "remote_url": "https://www.lua.org/ftp/lua-5.4.7.tar.gz",
+        "sha256": "9fbf5e28ef86c69858f6d3d34eccc32e911c1a28b4120ff3e84aaa70cfbf1e30",
+        "size": 374097,
+        "token": "https://www.lua.org/ftp/lua-5.4.7.tar.gz",
+        "wanted": "lua-5.4.7.tar.gz"
+      },
+      {
+        "dst_name": "lua-5.4.7-shared_library-1.patch",
+        "gost12": "f1a61e8cad53d85453c1fa4a51f0ade09524cbc17aa1ccaff1b3dc1cc7fce45d",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "lua-5.4.7-shared_library-1.patch",
+        "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.2/lua-5.4.7-shared_library-1.patch",
+        "sha256": "44324a802822f0a35d095aaad2f5f58fa7b1821ae87ae44dbcfc8a23fcd2e67e",
+        "size": 3403,
+        "token": "https://www.linuxfromscratch.org/patches/blfs/12.2/lua-5.4.7-shared_library-1.patch",
+        "wanted": "lua-5.4.7-shared_library-1.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.4.7-1",
+    "gost12": "40939cf6f76bbcc92fccd1ff4f43c0e5ff5c4d100db56ac8166de0b0781e27bd",
+    "license": "MIT",
+    "name_tag": "lua",
+    "preprocessed_sha256": "eec3f3766113dc717b7e6ab3c2533183883ebdf30b7209790b10ce772c62a4e5",
+    "release": "1",
+    "sha256": "ca0e51bacc3065c25e047d1004c39aa31437ed51894e58ab846373a084111028",
+    "summary": "Lua - a lightweight, embeddable scripting language with high performance",
+    "url": "https://www.lua.org",
+    "version": "5.4.7"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.linuxfromscratch.org",
+      "www.lua.org"
+    ]
+  }
+}

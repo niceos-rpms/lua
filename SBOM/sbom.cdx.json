@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.lua.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "lua",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lua"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.4.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ca0e51bacc3065c25e047d1004c39aa31437ed51894e58ab846373a084111028"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b82b22c1c5e14ef5bc9c7a79b9c3939b3e9cb00c51d4822e1b2930e1c6d50bc0"
+        }
+      ],
+      "purl": "pkg:rpm/lua@5.4.7-1",
+      "type": "library",
+      "version": "5.4.7-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9fbf5e28ef86c69858f6d3d34eccc32e911c1a28b4120ff3e84aaa70cfbf1e30"
+        }
+      ],
+      "name": "lua-5.4.7.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.lua.org/ftp/lua-5.4.7.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lua-5.4.7.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "44324a802822f0a35d095aaad2f5f58fa7b1821ae87ae44dbcfc8a23fcd2e67e"
+        }
+      ],
+      "name": "lua-5.4.7-shared_library-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.linuxfromscratch.org/patches/blfs/12.2/lua-5.4.7-shared_library-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lua-5.4.7-shared_library-1.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.lua.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "lua",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lua"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.4.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ca0e51bacc3065c25e047d1004c39aa31437ed51894e58ab846373a084111028"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b82b22c1c5e14ef5bc9c7a79b9c3939b3e9cb00c51d4822e1b2930e1c6d50bc0"
+        }
+      ],
+      "purl": "pkg:rpm/lua@5.4.7-1",
+      "type": "library",
+      "version": "5.4.7-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
